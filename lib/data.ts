@@ -14,7 +14,7 @@ export const profile = {
   about:
     "Informatics graduate with hands-on experience in designing systems, developing web application features, and delivering functional solutions focused on user needs",
   photo: "/profil1.jpeg", 
-  cv: "https://drive.google.com/file/d/1_9Un5W9-ZUChp0KY6XbyH54Lot68tFqI/view?usp=sharing", 
+  cv: "https://drive.google.com/file/d/1Mv2Q1eksBmoObxe-WkD2OJUIUWU390VG/view?usp=sharing", 
 };
 
 export const tools = [
@@ -30,7 +30,7 @@ export const tools = [
   },
   {
     group: "Networking",
-    items: ["LAN installation", "Cable crimping", "Switch", "Router", "Patch panel"],
+    items: ["LAN installation", "Cable crimping", "Switch", "Router"],
   },
 ];
 
@@ -71,9 +71,9 @@ export const experience: TimelineItem[] = [
     title: "Full-Stack Developer (Intern)",
     org: "PT Kawan Solusi Teknologi",
     points: [
-      "Fixed bugs and optimized the user interface of an ERP platform for PDAM (regional water utilities) using HTML, CSS, Blade, and JavaScript, making it more consistent and responsive.",
-      "Built a feature that automates the generation of SPK (work order) and Berita Acara (official report) documents in PDF and Excel from customer and system data.",
-      "Developed Laravel applications with the MVC architecture and PostgreSQL, collaborating through Git and GitHub.",
+      "Completed 31 improvement and bug-fixing tasks across 4 modules of a PDAM ERP platform: Customer Services, Technical Services, Procurement, and Customer Management.",
+      "Inspected selected application features to identify issues, fix bugs and input validation errors, and improve user interface consistency to better meet user requirements.",
+      "Developed automated generation features for SPK (Work Orders) and BA (Minutes of Meeting) documents in PDF and Excel formats based on customer and system data, using Laravel with MVC architecture and PostgreSQL, and managed code using Git/GitHub.",
     ],
   },
   {
